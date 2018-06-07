@@ -2,3 +2,5 @@ We will explain each steps to build the board with a third-party manufacturer su
 We will also explain step by step the whole process into making your own sailboat. From installing the different codes on different devices to running it in the sea.
 
 To start please follow the [next page](Getting-the-material)
+
+If you have made your autonomous sailboat, you want to give a feedback on the designs or the tutorial itself, please [contact me](ulyssevautier.github.io) (Ulysse Vautier)
