@@ -1,0 +1,18 @@
+We use [SeeedStudio](https://www.seeedstudio.com/fusion_pcb.html) to manufacture the boards. It's fast, cheap and reliable.
+
+First download the Gerber files archive (the .zip) for both boards in the *Gerber* folders of each of [them](https://github.com/Plymouth-Sailboat/Sailboat-Meca/tree/master/Electronic%20Board/Sailboat%20Kicad).
+
+Then go to the website of [SeeedStudio Fusion PCB](https://www.seeedstudio.com/fusion_pcb.html).
+Click "Add Gerber Files" and choose one of the board gerber .zip file.
+
+You don't need to change any configurations. You can still change the color of your board, the material and the surface finish. Only the color modification doesn't affect the price.
+
+Once you are satisfied click "Add to Cart" on the right panel.
+
+Do the steps above again for the other board.
+
+You can then checkout as any online shopping website.
+The process takes normally one week. You should receive your board in less than a month (wherever you are).
+
+Once you receive the boards you can solder them on the [next step](Soldering-the-board) !  
+If you are bored waiting for your boards you can still work on the [Raspberry Pi](Preparing-the-Raspberry-Pi) or the [Arduino](Preparing-the-Arduino)
