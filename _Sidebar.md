@@ -1,7 +1,7 @@
 * [Home](/Plymouth-Sailboat/Sailboat-Meca/wiki/)
 * [Tutorial](/Plymouth-Sailboat/SailBoat-Meca/wiki/Tutorial)
   * [Getting the Material](/Plymouth-Sailboat/SailBoat-Meca/wiki/Getting-the-material)
-  * [Building the board](/Plymouth-Sailboat/SailBoat-Meca/wiki/Building-the-board])
+  * [Building the board](/Plymouth-Sailboat/SailBoat-Meca/wiki/Building-the-board)
     * [Get the board Manufactured](/Plymouth-Sailboat/SailBoat-Meca/wiki/Get-the-board-Manufactured)
     * [Soldering the board](/Plymouth-Sailboat/SailBoat-Meca/wiki/Soldering-the-board)
     * [Assembling the control box](/Plymouth-Sailboat/SailBoat-Meca/wiki/Assembling-the-control-box)
