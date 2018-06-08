@@ -2,8 +2,12 @@ We use [SeeedStudio](https://www.seeedstudio.com/fusion_pcb.html) to manufacture
 
 First download the Gerber files archive (the .zip) for both boards in the *Gerber* folders of each of [them](https://github.com/Plymouth-Sailboat/Sailboat-Meca/tree/master/Electronic%20Board/Sailboat%20Kicad).
 
+![Zip archive of gerber files](https://raw.githubusercontent.com/Plymouth-Sailboat/plymouth-sailboat.github.io/master/img/Wiki/seeedstudio1.PNG)
+
 Then go to the website of [SeeedStudio Fusion PCB](https://www.seeedstudio.com/fusion_pcb.html).
 Click "Add Gerber Files" and choose one of the board gerber .zip file.
+
+![Adding gerber files to Seeedstudio](https://raw.githubusercontent.com/Plymouth-Sailboat/plymouth-sailboat.github.io/master/img/Wiki/seeedstudio2.PNG)
 
 You don't need to change any configurations. You can still change the color of your board, the material and the surface finish. Only the color modification doesn't affect the price.
 
