@@ -1,4 +1,5 @@
-First you will need to list and purchase all the material to transform your sailing robot into an autonomous robot.
+First you will need to list and purchase all the material to transform your sailing robot into an autonomous robot.  
+If you have everything, go directly to [building the custom board](Building-the-board).
 
 For that you need 3 main components : 
 * Computation
