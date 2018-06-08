@@ -3,9 +3,9 @@ We will now explain the whole process of manufacturing, soldering and assembling
 If you didn't purchase the material, we suggest reading the [previous step](Getting-the-material).
 
 The steps of assembly is as follow : 
-* Third-party manufacturing (Get-the-board-Manufactured)
-* Soldering (Soldering-the-board)
-* Assembly (Assembling-the-control-box)
+* [Third-party manufacturing](Get-the-board-Manufactured)
+* [Soldering](Soldering-the-board)
+* [Assembly](Assembling-the-control-box)
 
 We need two different boards manufactured and soldered.
 
