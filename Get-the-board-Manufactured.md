@@ -13,6 +13,8 @@ You don't need to change any configurations. You can still change the color of y
 
 Once you are satisfied click "Add to Cart" on the right panel.
 
+![Add to cart](https://raw.githubusercontent.com/Plymouth-Sailboat/plymouth-sailboat.github.io/master/img/Wiki/seeedstudio3.PNG)
+
 Do the steps above again for the other board.
 
 You can then checkout as any online shopping website.
