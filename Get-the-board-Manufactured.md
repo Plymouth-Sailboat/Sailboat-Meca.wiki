@@ -11,6 +11,10 @@ Click "Add Gerber Files" and choose one of the board gerber .zip file.
 
 You don't need to change any configurations. You can still change the color of your board, the material and the surface finish. Only the color modification doesn't affect the price.
 
+The size of the board should change accordingly. If it doesn't here are the values : 
+* Arduino Interface Board : 99.7 * 68.6 mm
+* Raspberry Pi Interface Board : 99.1 * 69.9 mm
+
 Once you are satisfied click "Add to Cart" on the right panel.
 
 ![Add to cart](https://raw.githubusercontent.com/Plymouth-Sailboat/plymouth-sailboat.github.io/master/img/Wiki/seeedstudio3.PNG)
