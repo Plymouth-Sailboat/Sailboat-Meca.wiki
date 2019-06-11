@@ -10,6 +10,6 @@ If you are a novice in this field, we suggest you read [this quick start guide](
 The pictures show the Arduino Interface board, front and back. This board is to be connected to the Arduino and acts as a connector interface to the sensors, as well as power distribution to the different components of the boat.
 
 Follow carefully the BOM to solder the right components to the board : [BOM for the Arduino Interface Board](https://github.com/Plymouth-Sailboat/Sailboat-Meca/blob/master/Electronic%20Board/Sailboat%20Kicad/Board1-Arduino/BOM.xlsx). The references should be written on each side of the components. Follow the BOM to know in which place the components have to be soldered.
-Another way is, if you are comfortable with the CAD software KiCad, is to look directly at the [https://github.com/Plymouth-Sailboat/Sailboat-Meca/blob/master/Electronic%20Board/Sailboat%20Kicad/Board1-Arduino/Arduino%20Interface.kicad_pcb](KiCad PCB file).
+Another way is, if you are comfortable with the CAD software KiCad, is to look directly at the [KiCad PCB file](https://github.com/Plymouth-Sailboat/Sailboat-Meca/blob/master/Electronic%20Board/Sailboat%20Kicad/Board1-Arduino/Arduino%20Interface.kicad_pcb).
 
 The same goes for the Raspberry Pi board :  [BOM for the RPI Interface Board](https://github.com/Plymouth-Sailboat/Sailboat-Meca/blob/master/Electronic%20Board/Sailboat%20Kicad/Board2-RPI/BOM.xlsx). The Raspberry Pi board is a lot easier since it only involves Pin headers.
