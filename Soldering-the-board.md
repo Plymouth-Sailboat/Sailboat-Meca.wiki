@@ -13,6 +13,8 @@ The pictures show the Arduino Interface board, front and back. This board is to 
 Follow carefully the BOM to solder the right components to the board : [BOM for the Arduino Interface Board](https://github.com/Plymouth-Sailboat/Sailboat-Meca/blob/master/Electronic%20Board/Sailboat%20Kicad/Board1-Arduino/BOM.xlsx). The references should be written on each side of the components. Follow the BOM to know in which place the components have to be soldered.
 Another way is, if you are comfortable with the CAD software KiCad, is to look directly at the [KiCad PCB file](https://github.com/Plymouth-Sailboat/Sailboat-Meca/blob/master/Electronic%20Board/Sailboat%20Kicad/Board1-Arduino/Arduino%20Interface.kicad_pcb).
 
+**Be careful of the direction of the components, mostly the connectors. The boards uses both faces. One face will connect to the Arduino and the other to the RPi Interface Board. The component is to be placed where its reference is printed on the PCB. Then soldered on the opposite face.**
+
 ### Battery Connector and Switch
 Two connectors might be different depending on your materials. One is the battery connector and the other is the switch.
 
