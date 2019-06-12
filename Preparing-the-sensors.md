@@ -36,10 +36,9 @@ You simply need to remove the cable from the connectors and reorder them. This i
 Here is a video which explains better the mechanism. It is suggested to watch at 3:46 to see how to disassemble the connector : [Video](https://youtu.be/kRvDgiX4Sk4?t=226)
 
 ### If the connector is wrong
-If the connector is wrong, you will need to change the connector. **It is recommended** to buy a fully wired connector instead of wiring yourself the connector. If you have the right tools and you know what you are doing, then you probably won't read this part.
+If the connector is wrong, you will need to change the connector. **It is recommended** to buy a fully wired connector instead of wiring yourself the connector with the clamps. If you have the right tools and you know what you are doing, then you probably won't read this part.
 
-You can either buy a fully wired with the wires already in the connector, of wires with clamps and the connector separately.
-
+You can either buy a fully wired with the wires already in the connector, or wires with clamps and the connector separately.  
 Then you will have to solder the wires from the sensor/module to the wires of the connector.
 
  ![Caution](https://raw.githubusercontent.com/Plymouth-Sailboat/plymouth-sailboat.github.io/master/img/Wiki/goodbad.jpg)
