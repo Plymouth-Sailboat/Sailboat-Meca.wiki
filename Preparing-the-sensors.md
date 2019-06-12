@@ -20,14 +20,14 @@ The Serial connector is a 4-pin JST-PH-S4B connector. The pins are GND,5V,Tx,Rx.
 <img src="https://raw.githubusercontent.com/Plymouth-Sailboat/plymouth-sailboat.github.io/master/img/Wiki/jst-ph-s4b-Serial.jpg" width=400/>
 
 ### Analog
-The Analog connector is a 2-pin JST-PH-S2B connector. The pins are GND,Analog. This is used for the wind sensor for example : 
+The Analog connector is a 3-pin JST-PH-S3B connector. The pins are GND,5V and Analog. This is used for the wind sensor for example : 
 
-![JST-PH-S4B-A](https://raw.githubusercontent.com/Plymouth-Sailboat/plymouth-sailboat.github.io/master/img/Wiki/jst-ph-s2b-A.jpg)
+<img src="https://raw.githubusercontent.com/Plymouth-Sailboat/plymouth-sailboat.github.io/master/img/Wiki/jst-ph-s3b-A.jpg" width=400/>
 
 ### Digital
-The Digital connector is a 2-pin JST-PH-S2B connector. The pins are GND,Digital. This is used for the wind anemometer for example, or to count encoders : 
+The Digital connector is a 2-pin JST-PH-S2B connector. The pins are GND,Digital. The power at 5V is not given on this connector. If it is needed, it should be connected to another connector. This is used for the wind anemometer for example, or to count encoders : 
 
-![JST-PH-S4B-D](https://raw.githubusercontent.com/Plymouth-Sailboat/plymouth-sailboat.github.io/master/img/Wiki/jst-ph-s2b-D.jpg)
+![JST-PH-S2B-D](https://raw.githubusercontent.com/Plymouth-Sailboat/plymouth-sailboat.github.io/master/img/Wiki/jst-ph-s2b-D.jpg)
 
 ## Preparing the cables
 ### If the connector is right but the order is wrong
