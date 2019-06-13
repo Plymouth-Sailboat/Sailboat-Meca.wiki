@@ -163,5 +163,5 @@ Next let's look at the pin configuration. Normally you shouldn't have to change 
 
 These simply match the different sensors to their corresponding pins. This can be useful if you don't use our manufactured board, but connect yourself the sensors to the Arduino. In the case where you have built the boards, you shouldn't have to change it. Here is a diagram defining the boards connectors name and their equivalent on the Arduino : 
 
-
+![Arduino Pin](https://raw.githubusercontent.com/Plymouth-Sailboat/plymouth-sailboat.github.io/master/img/Wiki/ArduinoPin.png)
 
