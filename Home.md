@@ -3,4 +3,4 @@ We will also explain step by step the whole process into making your own sailboa
 
 To start please follow the [next page](Getting-the-material)
 
-If you have made your autonomous sailboat, you want to give a feedback on the designs or the tutorial itself, please [contact me](https://ulyssevautier.github.io) (Ulysse Vautier)
+If you have made your autonomous sailboat, and you want to give a feedback on the designs or the tutorial itself, please [contact me](https://ulyssevautier.github.io) (Ulysse Vautier)
