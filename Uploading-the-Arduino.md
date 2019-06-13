@@ -1,5 +1,5 @@
 # Introduction
-This part uses the code from the github repository [Arduino Interface](https://github.com/Plymouth-Sailboat/SailBoatArduinoInterface). It will direclty work with the source codes (since you will probably need to change it to match your sailboat). But already available HEX files can be downloaded directly from the [Releases](https://github.com/Plymouth-Sailboat/SailBoatArduinoInterface/releases) of the repository. **Please consider** that the HEX files are made for our sailboats.
+This part uses the code from the github repository [Arduino Interface](https://github.com/Plymouth-Sailboat/SailBoatArduinoInterface). We will direclty work with the source codes (since you will probably need to change it to match your sailboat). But already available HEX files can be downloaded directly from the [Releases](https://github.com/Plymouth-Sailboat/SailBoatArduinoInterface/releases) of the repository. **Please consider** that the HEX files are made for our sailboats.
 
 Before we begin, please either clone the repository using Git, or download the source code in the [Releases](https://github.com/Plymouth-Sailboat/SailBoatArduinoInterface/releases).
 
@@ -50,4 +50,4 @@ To do this, go to the Tools bar and change the board as shown in the picture. Yo
 
 Once this is done, the code can be uploaded to the Arduino. Click on the arrow on the top left of the IDE (called "Upload"), and the code should be uploaded to the Arduino.
 
-Now that you know how to upload the code, we will modify it to match your hardware on the [Next page](https://github.com/Plymouth-Sailboat/SailBoat-Meca/wiki/Hardware-Configuration)
+Now that you know how to upload the code, we will modify it to match your hardware on the [Next page](https://github.com/Plymouth-Sailboat/SailBoat-Meca/wiki/Hardware-Configuration).
