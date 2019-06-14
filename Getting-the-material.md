@@ -17,7 +17,7 @@ The **Sensors** are of your choices. But a bare minimum to render your sailing r
 
 The **Actuators** depends on your hardware. Unfortunately it won't be possible to help you on how to choose your motor since it highly depends on your robot. Nevertheless, we suggest **servomotors**, one that is strong for your sail and a weaker one for your rudder. We suggest [KingMax](http://www.kingmaxhobby.com) servomotors for small sailboats (< 1.5m Length Over All) and [RMG Sailwinch](https://www.rmgsailwinch.com.au) for bigger boats. You can find servomotors in these brands which have already a winch to roll the cables.
 
-Don't hesitate to look at the [BOM](https://github.com/Plymouth-Sailboat/Sailboat-Meca/blob/master/BOM.xlsx) to see all the parts we used.
+**Don't hesitate to look at the [BOM](https://github.com/Plymouth-Sailboat/Sailboat-Meca/blob/master/BOM.xlsx) to see all the parts we used.** The BOM is composed of multiple sheets, categorizing the different parts (Sensors, Computation, Board Components and Mechanical Parts).
 
 The main components are listed below : 
 * Raspberry Pi
