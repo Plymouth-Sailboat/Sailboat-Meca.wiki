@@ -10,5 +10,6 @@
     * [Uploading the Arduino](/Plymouth-Sailboat/SailBoat-Meca/wiki/Uploading-the-Arduino)
     * [Hardware Configuration](/Plymouth-Sailboat/SailBoat-Meca/wiki/Hardware-Configuration)
   * [Preparing the Raspberry Pi](/Plymouth-Sailboat/SailBoat-Meca/wiki/Preparing-the-Raspberry-Pi)
+  * [Summary of the build](/Plymouth-Sailboat/SailBoat-Meca/wiki/Summary-of-the-build)
   * [Run the first tests](/Plymouth-Sailboat/SailBoat-Meca/wiki/Run-the-first-tests)
   * [Creating your own controller](/Plymouth-Sailboat/SailBoat-Meca/wiki/Creating-your-own-controller)
