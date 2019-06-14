@@ -1,4 +1,4 @@
-We use [SeeedStudio](https://www.seeedstudio.com/fusion_pcb.html) to manufacture the boards. It's fast, cheap and reliable.
+We use [SeeedStudio](https://www.seeedstudio.com/fusion_pcb.html) to manufacture the boards. It's fast, cheap and reliable. This third-party is used to manufacture the PCB only, to be soldered later with the components. Other services can be used such as PCBA (PCB Assembly) to have the board completely soldered. Multiple manufacturers exist to get the PCBA. Compared to the simple PCB manufacturing, the cost will add the components and a service fee. The cost is higher but the quality of the soldering will probably be better.
 
 First download the Gerber files archive (the .zip) for both boards in the *Gerber* folders of each of [them](https://github.com/Plymouth-Sailboat/Sailboat-Meca/tree/master/Electronic%20Board/Sailboat%20Kicad).
 
