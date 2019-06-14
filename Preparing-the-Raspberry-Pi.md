@@ -1,0 +1,1 @@
+To prepare the Raspberry Pi, please look at the Wiki of the repository [SailBoatROS](https://github.com/Plymouth-Sailboat/SailBoatROS/wiki). This explains all the steps to install the image, understand how ROS is used and test the functions.
