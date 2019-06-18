@@ -1,4 +1,8 @@
-We will explain each step to build the board with a third-party manufacturer such as [SeeedStudio](https://www.seeedstudio.com/fusion_pcb.html).
+There are two options to building the control box. One that is using only off-the-shelf components and one that requires to manufacture and solder a custom PCB board.  
+This wiki will explain both methods.  
+Part of this wiki will explain each step to build the board with a third-party manufacturer such as [SeeedStudio](https://www.seeedstudio.com/fusion_pcb.html).
+The other part will explain how to connect the whole system with off-the-shelf components.
+
 We will also explain step by step the whole process into making your own sailboat. From installing the different codes on different devices to running it in the sea.
 
 To start please follow the [next page](Getting-the-material)
