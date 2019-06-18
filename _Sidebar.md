@@ -2,6 +2,8 @@
 * [Tutorial](/Plymouth-Sailboat/SailBoat-Meca/wiki/Tutorial)
   * [Getting the Material](/Plymouth-Sailboat/SailBoat-Meca/wiki/Getting-the-material)
   * [Off-the-shelf Control Box](/Plymouth-Sailboat/SailBoat-Meca/wiki/Off-the-shelf-control-box)
+    * [Assembling the control box](/Plymouth-Sailboat/SailBoat-Meca/wiki/Assembling-the-off-the-shelf-box)
+    * [Preparing the sensor cables for the off-the-shelf control box](/Plymouth-Sailboat/SailBoat-Meca/wiki/Preparing-the-sensor-cables-for-the-box)
   * [Building the board](/Plymouth-Sailboat/SailBoat-Meca/wiki/Building-the-board)
     * [Get the board Manufactured](/Plymouth-Sailboat/SailBoat-Meca/wiki/Get-the-board-Manufactured)
     * [Soldering the board](/Plymouth-Sailboat/SailBoat-Meca/wiki/Soldering-the-board)
