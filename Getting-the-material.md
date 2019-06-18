@@ -27,4 +27,6 @@ The main components are listed below :
 * Components for the custom board. Refer to the [BOM](https://github.com/Plymouth-Sailboat/Sailboat-Meca/blob/master/BOM.xlsx)
 * The sensors you need. The bare minimum being the GPS, the IMU and the Wind Sensor.
 
+If you don't want to build the custom board, please follow [this page](Off-the-shelf-control-box).
+
 Once you have the components, we can go to the next step in [building the custom board](Building-the-board).
