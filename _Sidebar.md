@@ -6,7 +6,7 @@
     * [Get the board Manufactured](/Plymouth-Sailboat/SailBoat-Meca/wiki/Get-the-board-Manufactured)
     * [Soldering the board](/Plymouth-Sailboat/SailBoat-Meca/wiki/Soldering-the-board)
     * [Assembling the control box](/Plymouth-Sailboat/SailBoat-Meca/wiki/Assembling-the-control-box)
-  * [Preparing the sensor cables](/Plymouth-Sailboat/SailBoat-Meca/wiki/Preparing-the-sensor-cables)
+    * [Preparing the sensor cables](/Plymouth-Sailboat/SailBoat-Meca/wiki/Preparing-the-sensor-cables)
   * [Preparing the Arduino](/Plymouth-Sailboat/SailBoat-Meca/wiki/Preparing-the-Arduino)
     * [Uploading the Arduino](/Plymouth-Sailboat/SailBoat-Meca/wiki/Uploading-the-Arduino)
     * [Hardware Configuration](/Plymouth-Sailboat/SailBoat-Meca/wiki/Hardware-Configuration)
