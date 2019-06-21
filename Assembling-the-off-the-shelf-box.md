@@ -5,7 +5,8 @@ To assemble the off-the-shelf box, you need these components :
 * Raspberry Pi 3
 * [Mega Groove Shield](http://wiki.seeedstudio.com/Grove-Mega_Shield/)
 * [Adafruit Servo Shield](https://www.adafruit.com/product/1411)
-* 2 5V External Battery (Power bank) with 2A capability
+* 5V External Battery (Power bank) with 2A capability
+* 5V External Battery (Power bank) for the servo motors
 
 **Note that in this configuration, the Arduino is powered by the Raspberry Pi. This means that the sensors will also be powered by the Raspberry Pi. Please be careful that all sensors sums up using less power than the Raspberry Pi can allow.**
 
