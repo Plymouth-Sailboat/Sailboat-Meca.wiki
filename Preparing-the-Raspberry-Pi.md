@@ -1,3 +1,3 @@
 To prepare the Raspberry Pi, please look at the Wiki of the repository [SailBoatROS](https://github.com/Plymouth-Sailboat/SailBoatROS/wiki). This explains all the steps to install the image, understand how ROS is used and test the functions.
 
-The Raspberry Pi needs a Micro SD Card of at least 8Gb of memory. It is recommended to have a 16Gb Micro SD Card or more. All the components are given to power the Raspberry Pi and a Laptop is needed with a SD card port to install the image in it.
+The Raspberry Pi needs a Micro SD Card of at least 16Gb of memory. It is recommended to have a 32Gb Micro SD Card or more. All the components are given to power the Raspberry Pi and a Laptop is needed with a SD card port to install the image in it.
