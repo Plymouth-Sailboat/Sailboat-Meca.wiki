@@ -1,4 +1,5 @@
 * [Home](/Plymouth-Sailboat/Sailboat-Meca/wiki/)
+* [Boat's Frame of References](/Plymouth-Sailboat/SailBoat-Meca/wiki/Frame-of-Reference)
 * [Tutorial](/Plymouth-Sailboat/SailBoat-Meca/wiki/Tutorial)
   * [Getting the Material](/Plymouth-Sailboat/SailBoat-Meca/wiki/Getting-the-material)
   * [Off-the-shelf Control Box](/Plymouth-Sailboat/SailBoat-Meca/wiki/Off-the-shelf-control-box)
